@@ -91,7 +91,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+<img width="801" height="521" alt="image" src="https://github.com/user-attachments/assets/ee505275-ab07-4dcf-9d29-1415d58cc7bf" />
+
 # Output:
+<img width="196" height="402" alt="image" src="https://github.com/user-attachments/assets/a0e822d5-dae7-449b-840a-66612c000e0a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -134,7 +138,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+<img width="641" height="610" alt="image" src="https://github.com/user-attachments/assets/5d55ae72-c821-4706-b5eb-2cfb65a78b60" />
+
 # Output:
+<img width="360" height="493" alt="image" src="https://github.com/user-attachments/assets/629d4721-8d54-41af-b501-f72e4e401191" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
