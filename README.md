@@ -33,7 +33,6 @@
   Read the input marks.
 ### Step 7: 
   Calculate the average marks using the formula:
-   
   average=(math + science + english​)/3.0f
 ### Step 8: 
   Check if average is greater than or equal to 90.0f
@@ -56,7 +55,11 @@
 ### Step 11:
   Stop
 # Program:
+<img width="773" height="627" alt="image" src="https://github.com/user-attachments/assets/a6754fb9-b145-418e-a9f8-9cad333f0b4e" />
+
 # Output:
+<img width="758" height="597" alt="image" src="https://github.com/user-attachments/assets/0272ac5d-8db9-4351-9e55-c898e30edb16" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
