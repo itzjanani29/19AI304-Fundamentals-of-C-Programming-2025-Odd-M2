@@ -201,7 +201,7 @@ Thus, the program was implemented and executed successfully, and the required ou
   
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
-Datw: 15/09/2026
+Date: 15/09/2026
 # Ex.No:10
   Generate the C code to display the pattern below.  
   
