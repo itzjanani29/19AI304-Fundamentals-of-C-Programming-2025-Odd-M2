@@ -190,7 +190,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+<img width="851" height="672" alt="image" src="https://github.com/user-attachments/assets/1e04f66b-1a22-491e-8a98-7e8de3e17451" />
+
 # Output:
+<img width="473" height="563" alt="image" src="https://github.com/user-attachments/assets/5d58f398-b4b5-4688-8028-ac1c3d6d9474" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -243,6 +247,12 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  Program:
+  <img width="616" height="630" alt="image" src="https://github.com/user-attachments/assets/e9a077c8-204e-459e-af79-39041575e305" />
+  Output:
+  <img width="435" height="442" alt="image" src="https://github.com/user-attachments/assets/f790a0a8-e5d6-45c8-bf40-4548c976f48b" />
+
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
